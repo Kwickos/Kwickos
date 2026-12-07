@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="142" viewBox="0 0 420 142" role="img" aria-label="Kowo Studio: Screen recorder for macOS with automatic zoom, smooth cursor and motion blur.">
+<rect x="0.5" y="0.5" width="419" height="141" rx="16" fill="#141417" stroke="#26262B"/>
+<g transform="translate(22 22) scale(0.7857)"><rect width="56" height="56" rx="14" fill="#1D1D20"/><rect width="56" height="28" rx="14" fill="#FFFFFF" opacity="0.06"/><circle cx="28" cy="28" r="14.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.5"/><circle cx="28" cy="28" r="8.5" fill="#FF5A1F"/><rect x="0.5" y="0.5" width="55" height="55" rx="13.5" fill="none" stroke="rgba(255,255,255,0.10)"/></g>
+<text x="80" y="41" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#F3F1EC">Kowo Studio</text>
+<circle cx="84" cy="57" r="4" fill="#3178C6"/>
+<text x="94" y="61" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5E5C57">TypeScript</text>
+<path d="M392 37 L401 28 M394 28 H401 V35" fill="none" stroke="#9A978F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="22" y="98" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9A978F">Screen recorder for macOS with automatic zoom,</text>
+<text x="22" y="119" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9A978F">smooth cursor and motion blur.</text>
+</svg>
