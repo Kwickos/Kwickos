@@ -14,3 +14,7 @@
 ### Stack
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Stack: TypeScript, Rust, Swift, Python, Tauri, Electron, Next.js, Claude, Railway" src="./assets/stack-light.svg" width="100%"></picture>
+
+### Activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kwickos/Kwickos/output/activity-dark.svg"><img alt="Contribution activity over the last year" src="https://raw.githubusercontent.com/Kwickos/Kwickos/output/activity-light.svg" width="100%"></picture>
